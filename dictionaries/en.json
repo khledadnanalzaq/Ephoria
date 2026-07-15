@@ -1,0 +1,112 @@
+{
+  "site": {
+    "name": "Ephoria Clinics",
+    "shortName": "Ephoria",
+    "description": "Specialized clinics in dermatology, aesthetics, and laser with the latest medical technologies"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "beforeAfter": "Before & After",
+    "about": "About Us",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "title": "Rediscover Your Natural Beauty with Ephoria",
+    "subtitle": "Specialized clinics in dermatology, aesthetics, and laser with the latest medical technologies",
+    "cta": "Book Your Consultation",
+    "whatsapp": "WhatsApp"
+  },
+  "about": {
+    "title": "About Ephoria Clinics",
+    "description": "At Ephoria Clinics, we provide distinguished medical care combining the latest global technologies with high medical expertise, in a refined and comfortable environment that ensures a unique experience. Our specialized medical team prioritizes you, helping you achieve natural and safe results that enhance your confidence in your beauty.",
+    "stats": {
+      "years": "Years of Experience",
+      "clients": "Clients Served",
+      "satisfaction": "Satisfaction Rate"
+    },
+    "years": "15+",
+    "clients": "12,000+",
+    "satisfaction": "98%"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer a comprehensive range of medical and aesthetic services with the highest quality standards",
+    "items": [
+      {
+        "title": "Skin Care",
+        "description": "Skin care and cell rejuvenation using the latest technologies and approved medical products"
+      },
+      {
+        "title": "Dermatology & Aesthetics",
+        "description": "Wrinkle treatment, non-surgical face lifting, mole and skin tag removal"
+      },
+      {
+        "title": "Laser",
+        "description": "Laser hair removal, treatment of pigmentation and scars with the latest laser devices"
+      }
+    ]
+  },
+  "beforeAfter": {
+    "title": "Real Results That Speak for Themselves",
+    "subtitle": "Slide to see the difference — our patients' results are the best proof of our quality care",
+    "cases": [
+      { "title": "Filler", "before": "/images/before-after/filler-before.png", "after": "/images/before-after/filler-after.png" },
+      { "title": "Botox", "before": "/images/before-after/botox-before.png", "after": "/images/before-after/botox-after.png" },
+      { "title": "Laser", "before": "/images/before-after/laser-before.png", "after": "/images/before-after/laser-after.png" }
+    ],
+    "labels": {
+      "before": "Before",
+      "after": "After"
+    }
+  },
+  "whyUs": {
+    "title": "Why Ephoria?",
+    "items": [
+      { "title": "Experienced Doctors", "description": "A specialized medical team with years of experience in dermatology and aesthetics" },
+      { "title": "Latest Technology", "description": "We use the latest globally approved medical devices and technologies" },
+      { "title": "Luxury Experience", "description": "A refined and comfortable environment ensuring a distinctive treatment experience" },
+      { "title": "Personal Follow-up", "description": "A customized treatment plan with continuous follow-up to ensure the best results" }
+    ]
+  },
+  "location": {
+    "title": "Our Location & Hours",
+    "address": "Riyadh - King Abdulaziz Road - Al Ghadeer District",
+    "hours": "Saturday to Thursday",
+    "hoursTime": "7:00 AM - 11:00 PM",
+    "call": "Call Us",
+    "whatsapp": "WhatsApp",
+    "friday": "Friday: Closed"
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "items": [
+      { "name": "Noura A.", "text": "My experience with Ephoria Clinics was amazing. The team is professional, the place is elegant, and the results exceeded my expectations." },
+      { "name": "Sara M.", "text": "I thank the doctor for his personal follow-up with me. I felt in safe hands from the first session. I recommend it to everyone." },
+      { "name": "Reem F.", "text": "After the laser sessions, there is a clear difference and I have more confidence in my skin. Thank you to the Ephoria team for their professionalism." }
+    ]
+  },
+  "appointment": {
+    "title": "Book Your Free Consultation",
+    "subtitle": "Leave us your information and we will get back to you to confirm your appointment",
+    "name": "Name",
+    "phone": "Phone Number",
+    "service": "Service Required",
+    "servicePlaceholder": "Select a service",
+    "services": {
+      "skin": "Skin Care",
+      "dermatology": "Dermatology & Aesthetics",
+      "laser": "Laser"
+    },
+    "submit": "Send Request",
+    "success": "Your request has been submitted successfully. We will contact you soon."
+  },
+  "footer": {
+    "description": "Ephoria Clinics - Your premier destination for skin care, dermatology, and laser aesthetics in Riyadh",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us"
+  },
+  "langSwitch": "العربية"
+}
